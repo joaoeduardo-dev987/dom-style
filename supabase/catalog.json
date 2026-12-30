@@ -1,0 +1,2189 @@
+{
+ "categories": [
+  {
+   "slug": "camisetas",
+   "name": "Camisetas",
+   "image_url": "/images/products/categoria-camisetas-hd.jpg",
+   "sort": 1
+  },
+  {
+   "slug": "polos",
+   "name": "Polos",
+   "image_url": "/images/products/categoria-polos-hd.jpg",
+   "sort": 2
+  },
+  {
+   "slug": "conjuntos",
+   "name": "Conjuntos",
+   "image_url": "/images/products/categoria-conjuntos-hd.jpg",
+   "sort": 3
+  },
+  {
+   "slug": "bermudas",
+   "name": "Bermudas",
+   "image_url": "/images/products/categoria-bermudas-hd.jpg",
+   "sort": 4
+  },
+  {
+   "slug": "tenis",
+   "name": "Tênis",
+   "image_url": "/images/products/categoria-tenis-hd.jpg",
+   "sort": 5
+  },
+  {
+   "slug": "chinelos",
+   "name": "Chinelos & Slides",
+   "image_url": "/images/products/categoria-chinelos-hd.jpg",
+   "sort": 6
+  },
+  {
+   "slug": "combos",
+   "name": "Looks Completos",
+   "image_url": "/images/products/categoria-combos-hd.jpg",
+   "sort": 7
+  }
+ ],
+ "products": [
+  {
+   "slug": "look-camiseta-off-white-bermuda-jeans-black",
+   "name": "Look Camiseta Off-White + Bermuda Jeans Black",
+   "category": "combos",
+   "description": "Look completo e pronto para sair: camiseta off-white de caimento reto com a bermuda jeans black lavada com puídos. Acompanha slide preto e boné bege. Combinação limpa, que funciona do dia a dia ao rolê.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta off-white",
+    "Bermuda jeans black destroyed",
+    "Chinelo slide preto",
+    "Boné bege monograma"
+   ],
+   "price_cents": 53690,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-camiseta-off-white-bermuda-jeans-black-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": true,
+   "sort": 1,
+   "variants": [
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "conjunto-camisa-bermuda-texturizado-branco",
+   "name": "Conjunto Camisa + Bermuda Texturizado Branco",
+   "category": "conjuntos",
+   "description": "Conjunto de camisa de botão com gola aberta e bermuda de cós com elástico, no mesmo tecido texturizado branco. Leve, fresco e elegante para os dias de calor.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 26890,
+   "compare_at_cents": null,
+   "badge": "NOVO",
+   "images": [
+    "/images/products/conjunto-camisa-bermuda-texturizado-branco-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 2,
+   "variants": [
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "conjunto-polo-trico-bermuda-off-white",
+   "name": "Conjunto Polo Tricô + Bermuda Off-White",
+   "category": "conjuntos",
+   "description": "Polo em tricô com gola sem botões e bermuda canelada no mesmo tom off-white. O conjunto que veste bem em qualquer ocasião.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 28290,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/conjunto-polo-trico-bermuda-off-white-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 3,
+   "variants": [
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "camiseta-estampa-frontal-premium",
+   "name": "Camiseta Estampa Frontal Premium",
+   "category": "camisetas",
+   "description": "Camiseta de malha encorpada com estampa frontal de destaque. Gola careca reforçada e caimento regular.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 14790,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/camiseta-estampa-frontal-premium-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 4,
+   "variants": [
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "P",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "M",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "G",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "GG",
+     "stock": 10,
+     "sort": 13
+    }
+   ]
+  },
+  {
+   "slug": "tenis-couro-assinatura-bordada",
+   "name": "Tênis Couro Assinatura Bordada",
+   "category": "tenis",
+   "description": "Tênis de cano baixo com assinatura bordada na lateral, cadarço grosso e detalhe colorido no calcanhar. Sola branca de borracha.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 29890,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/tenis-couro-assinatura-bordada-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 5,
+   "variants": [
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "39",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "40",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "41",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "42",
+     "stock": 10,
+     "sort": 4
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "43",
+     "stock": 10,
+     "sort": 5
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "38",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "39",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "40",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "41",
+     "stock": 10,
+     "sort": 13
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "42",
+     "stock": 10,
+     "sort": 14
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "43",
+     "stock": 10,
+     "sort": 15
+    }
+   ]
+  },
+  {
+   "slug": "look-polo-gola-contraste-calca-marinho",
+   "name": "Look Polo Gola Contraste + Calça Marinho",
+   "category": "combos",
+   "description": "Polo branca com gola e punhos em contraste marinho, calça de sarja marinho e tênis branco com faixa tricolor. Look social-casual na medida.",
+   "composition": "",
+   "combo_items": [
+    "Polo branca gola contraste",
+    "Calça sarja marinho",
+    "Tênis branco faixa tricolor"
+   ],
+   "price_cents": 40690,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-polo-gola-contraste-calca-marinho-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": false,
+   "sort": 6,
+   "variants": [
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "chinelo-slide-listra-verde-vermelha",
+   "name": "Chinelo Slide Listra Verde e Vermelha",
+   "category": "chinelos",
+   "description": "Slide de tira larga com listra central verde e vermelha. Palmilha anatômica e solado antiderrapante.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 11190,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/chinelo-slide-listra-verde-vermelha-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 7,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "37/38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "39/40",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "41/42",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "43/44",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "37/38",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "39/40",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "41/42",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "43/44",
+     "stock": 10,
+     "sort": 13
+    }
+   ]
+  },
+  {
+   "slug": "look-camiseta-monograma-jeans-black",
+   "name": "Look Camiseta Monograma + Calça Jeans Black",
+   "category": "combos",
+   "description": "Camiseta branca com monograma degradê, calça jeans black com puídos, boné, shoulder bag e tênis preto. O look completo de quem não passa despercebido.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta branca monograma",
+    "Calça jeans black destroyed",
+    "Boné preto monograma",
+    "Shoulder bag",
+    "Tênis preto"
+   ],
+   "price_cents": 56190,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-camiseta-monograma-jeans-black-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": true,
+   "sort": 8,
+   "variants": [
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "polo-trico-gola-contraste",
+   "name": "Polo Tricô Gola Contraste",
+   "category": "polos",
+   "description": "Polo em tricô com gola e punhos em cor contrastante. Textura macia e caimento ajustado, disponível em quatro cores.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 19590,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/polo-trico-gola-contraste-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 9,
+   "variants": [
+    {
+     "color": "Bordô",
+     "color_hex": "#6E1F2A",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Bordô",
+     "color_hex": "#6E1F2A",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Bordô",
+     "color_hex": "#6E1F2A",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Bordô",
+     "color_hex": "#6E1F2A",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "P",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "M",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "G",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "GG",
+     "stock": 10,
+     "sort": 13
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "P",
+     "stock": 10,
+     "sort": 20
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "M",
+     "stock": 10,
+     "sort": 21
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "G",
+     "stock": 10,
+     "sort": 22
+    },
+    {
+     "color": "Off-White",
+     "color_hex": "#EFEBE0",
+     "size": "GG",
+     "stock": 10,
+     "sort": 23
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 30
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 31
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 32
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 33
+    }
+   ]
+  },
+  {
+   "slug": "look-camisa-verde-calca-bege",
+   "name": "Look Camisa Tricô Verde + Calça Bege",
+   "category": "combos",
+   "description": "Camisa de tricô verde militar com calça de sarja bege e tênis bege. Combinação em tons terrosos, sofisticada e confortável.",
+   "composition": "",
+   "combo_items": [
+    "Camisa tricô verde militar",
+    "Calça sarja bege",
+    "Tênis bege"
+   ],
+   "price_cents": 53790,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-camisa-verde-calca-bege-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": false,
+   "sort": 10,
+   "variants": [
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "40",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "42",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "44",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "46",
+     "stock": 10,
+     "sort": 4
+    }
+   ]
+  },
+  {
+   "slug": "conjunto-camiseta-bermuda-grafite-rosa",
+   "name": "Conjunto Camiseta + Bermuda Grafite Rosa",
+   "category": "conjuntos",
+   "description": "Conjunto streetwear de camiseta e bermuda de moletom cinza com estampa grafite rosa. Cordão contrastante na bermuda.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 28690,
+   "compare_at_cents": null,
+   "badge": "NOVO",
+   "images": [
+    "/images/products/conjunto-camiseta-bermuda-grafite-rosa-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 11,
+   "variants": [
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "tenis-casual-tres-listras",
+   "name": "Tênis Casual Três Listras",
+   "category": "tenis",
+   "description": "Tênis casual de cano baixo com três listras laterais e solado de borracha. Clássico que combina com tudo, em quatro cores.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 33390,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/tenis-casual-tres-listras-hd.jpg",
+    "/images/products/tenis-casual-tres-listras-2-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 12,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "39",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "40",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "41",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "42",
+     "stock": 10,
+     "sort": 4
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "43",
+     "stock": 10,
+     "sort": 5
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "38",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "39",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "40",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "41",
+     "stock": 10,
+     "sort": 13
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "42",
+     "stock": 10,
+     "sort": 14
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "43",
+     "stock": 10,
+     "sort": 15
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "38",
+     "stock": 10,
+     "sort": 20
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "39",
+     "stock": 10,
+     "sort": 21
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "40",
+     "stock": 10,
+     "sort": 22
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "41",
+     "stock": 10,
+     "sort": 23
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "42",
+     "stock": 10,
+     "sort": 24
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "43",
+     "stock": 10,
+     "sort": 25
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "38",
+     "stock": 10,
+     "sort": 30
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "39",
+     "stock": 10,
+     "sort": 31
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "40",
+     "stock": 10,
+     "sort": 32
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "41",
+     "stock": 10,
+     "sort": 33
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "42",
+     "stock": 10,
+     "sort": 34
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "43",
+     "stock": 10,
+     "sort": 35
+    }
+   ]
+  },
+  {
+   "slug": "conjunto-camisa-bermuda-creme",
+   "name": "Conjunto Camisa + Bermuda Creme",
+   "category": "conjuntos",
+   "description": "Conjunto de camisa de botão manga curta e bermuda com elástico em tecido texturizado creme. Visual de férias o ano inteiro.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 32990,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/conjunto-camisa-bermuda-creme-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 13,
+   "variants": [
+    {
+     "color": "Creme",
+     "color_hex": "#EDE6D6",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Creme",
+     "color_hex": "#EDE6D6",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Creme",
+     "color_hex": "#EDE6D6",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Creme",
+     "color_hex": "#EDE6D6",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "tenis-couro-faixa-tricolor",
+   "name": "Tênis Couro Faixa Tricolor",
+   "category": "tenis",
+   "description": "Tênis de couro com faixa tricolor na lateral e solado colorido. Detalhes que aparecem a cada passo.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 42090,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/tenis-couro-faixa-tricolor-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 14,
+   "variants": [
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "39",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "40",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "41",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "42",
+     "stock": 10,
+     "sort": 4
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "43",
+     "stock": 10,
+     "sort": 5
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "38",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "39",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "40",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "41",
+     "stock": 10,
+     "sort": 13
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "42",
+     "stock": 10,
+     "sort": 14
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "43",
+     "stock": 10,
+     "sort": 15
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "38",
+     "stock": 10,
+     "sort": 20
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "39",
+     "stock": 10,
+     "sort": 21
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "40",
+     "stock": 10,
+     "sort": 22
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "41",
+     "stock": 10,
+     "sort": 23
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "42",
+     "stock": 10,
+     "sort": 24
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "43",
+     "stock": 10,
+     "sort": 25
+    }
+   ]
+  },
+  {
+   "slug": "look-camiseta-marinho-calca-cinza",
+   "name": "Look Camiseta Marinho + Calça Cinza",
+   "category": "combos",
+   "description": "Camiseta marinho com faixa no peito, calça de sarja cinza e tênis marinho. Look urbano e versátil.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta marinho faixa no peito",
+    "Calça sarja cinza",
+    "Tênis marinho"
+   ],
+   "price_cents": 55890,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-camiseta-marinho-calca-cinza-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": false,
+   "sort": 15,
+   "variants": [
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "40",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "42",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "44",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Marinho",
+     "color_hex": "#1C2740",
+     "size": "46",
+     "stock": 10,
+     "sort": 4
+    }
+   ]
+  },
+  {
+   "slug": "polo-piquet-classica",
+   "name": "Polo Piquet Clássica",
+   "category": "polos",
+   "description": "Polo em piquet com dois botões e bordado discreto no peito. A peça clássica que não pode faltar no guarda-roupa.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 17390,
+   "compare_at_cents": 22290,
+   "badge": "22% OFF",
+   "images": [
+    "/images/products/polo-piquet-classica-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 16,
+   "variants": [
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 13
+    },
+    {
+     "color": "Azul-Claro",
+     "color_hex": "#C9D6E3",
+     "size": "P",
+     "stock": 10,
+     "sort": 20
+    },
+    {
+     "color": "Azul-Claro",
+     "color_hex": "#C9D6E3",
+     "size": "M",
+     "stock": 10,
+     "sort": 21
+    },
+    {
+     "color": "Azul-Claro",
+     "color_hex": "#C9D6E3",
+     "size": "G",
+     "stock": 10,
+     "sort": 22
+    },
+    {
+     "color": "Azul-Claro",
+     "color_hex": "#C9D6E3",
+     "size": "GG",
+     "stock": 10,
+     "sort": 23
+    }
+   ]
+  },
+  {
+   "slug": "tenis-running-amortecido",
+   "name": "Tênis Running Amortecido",
+   "category": "tenis",
+   "description": "Tênis de corrida com amortecimento aparente no solado e cabedal em tela respirável. Conforto para o dia inteiro.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 30390,
+   "compare_at_cents": null,
+   "badge": "NOVO",
+   "images": [
+    "/images/products/tenis-running-amortecido-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 17,
+   "variants": [
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "39",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "40",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "41",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "42",
+     "stock": 10,
+     "sort": 4
+    },
+    {
+     "color": "Verde Militar",
+     "color_hex": "#55613F",
+     "size": "43",
+     "stock": 10,
+     "sort": 5
+    },
+    {
+     "color": "Roxo",
+     "color_hex": "#5B3F8C",
+     "size": "38",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Roxo",
+     "color_hex": "#5B3F8C",
+     "size": "39",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Roxo",
+     "color_hex": "#5B3F8C",
+     "size": "40",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Roxo",
+     "color_hex": "#5B3F8C",
+     "size": "41",
+     "stock": 10,
+     "sort": 13
+    },
+    {
+     "color": "Roxo",
+     "color_hex": "#5B3F8C",
+     "size": "42",
+     "stock": 10,
+     "sort": 14
+    },
+    {
+     "color": "Roxo",
+     "color_hex": "#5B3F8C",
+     "size": "43",
+     "stock": 10,
+     "sort": 15
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "38",
+     "stock": 10,
+     "sort": 20
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "39",
+     "stock": 10,
+     "sort": 21
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "40",
+     "stock": 10,
+     "sort": 22
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "41",
+     "stock": 10,
+     "sort": 23
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "42",
+     "stock": 10,
+     "sort": 24
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "43",
+     "stock": 10,
+     "sort": 25
+    },
+    {
+     "color": "Azul",
+     "color_hex": "#2F55B4",
+     "size": "38",
+     "stock": 10,
+     "sort": 30
+    },
+    {
+     "color": "Azul",
+     "color_hex": "#2F55B4",
+     "size": "39",
+     "stock": 10,
+     "sort": 31
+    },
+    {
+     "color": "Azul",
+     "color_hex": "#2F55B4",
+     "size": "40",
+     "stock": 10,
+     "sort": 32
+    },
+    {
+     "color": "Azul",
+     "color_hex": "#2F55B4",
+     "size": "41",
+     "stock": 10,
+     "sort": 33
+    },
+    {
+     "color": "Azul",
+     "color_hex": "#2F55B4",
+     "size": "42",
+     "stock": 10,
+     "sort": 34
+    },
+    {
+     "color": "Azul",
+     "color_hex": "#2F55B4",
+     "size": "43",
+     "stock": 10,
+     "sort": 35
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "38",
+     "stock": 10,
+     "sort": 40
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "39",
+     "stock": 10,
+     "sort": 41
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "40",
+     "stock": 10,
+     "sort": 42
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "41",
+     "stock": 10,
+     "sort": 43
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "42",
+     "stock": 10,
+     "sort": 44
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "43",
+     "stock": 10,
+     "sort": 45
+    }
+   ]
+  },
+  {
+   "slug": "look-camiseta-preta-monograma-jeans-claro",
+   "name": "Look Camiseta Preta Monograma + Jeans Claro",
+   "category": "combos",
+   "description": "Camiseta preta com monograma tom sobre tom, calça jeans claro com puídos e tênis cinza. Contraste preto e claro que chama atenção.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta preta monograma",
+    "Calça jeans claro destroyed",
+    "Tênis cinza"
+   ],
+   "price_cents": 35590,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-camiseta-preta-monograma-jeans-claro-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": false,
+   "sort": 18,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "40",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "42",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "44",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "46",
+     "stock": 10,
+     "sort": 4
+    }
+   ]
+  },
+  {
+   "slug": "conjunto-camisa-bermuda-branco-liso",
+   "name": "Conjunto Camisa + Bermuda Branco Liso",
+   "category": "conjuntos",
+   "description": "Conjunto de camisa de botão e bermuda com elástico em tecido branco liso. Leve, minimalista e fácil de usar.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 22890,
+   "compare_at_cents": 27790,
+   "badge": "18% OFF",
+   "images": [
+    "/images/products/conjunto-camisa-bermuda-branco-liso-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 19,
+   "variants": [
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "look-monograma-bege-preto",
+   "name": "Look Monograma Bege + Preto",
+   "category": "combos",
+   "description": "Camiseta preta com recorte monograma bege, bermuda monograma no mesmo tom, slide preto e boné. Look marcante para quem gosta de estampa.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta preta recorte monograma",
+    "Bermuda monograma bege",
+    "Chinelo slide preto",
+    "Boné bege monograma"
+   ],
+   "price_cents": 58690,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-monograma-bege-preto-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": true,
+   "sort": 20,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "tenis-couro-total-black",
+   "name": "Tênis Couro Total Black",
+   "category": "tenis",
+   "description": "Tênis de couro todo preto, do cabedal ao solado. Discreto, resistente e fácil de combinar.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 34790,
+   "compare_at_cents": 41590,
+   "badge": "16% OFF",
+   "images": [
+    "/images/products/tenis-couro-total-black-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 21,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "39",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "40",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "41",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "42",
+     "stock": 10,
+     "sort": 4
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "43",
+     "stock": 10,
+     "sort": 5
+    }
+   ]
+  },
+  {
+   "slug": "bermuda-moletom-streetwear-estampada",
+   "name": "Bermuda Moletom Streetwear Estampada",
+   "category": "bermudas",
+   "description": "Bermuda de moletom com estampas streetwear, cós com elástico e cordão. Conforto e atitude.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 14490,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/bermuda-moletom-streetwear-estampada-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 22,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "P",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "M",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "G",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Cinza",
+     "color_hex": "#9A9A98",
+     "size": "GG",
+     "stock": 10,
+     "sort": 13
+    }
+   ]
+  },
+  {
+   "slug": "camiseta-premium-monograma",
+   "name": "Camiseta Premium Monograma",
+   "category": "camisetas",
+   "description": "Camiseta de malha premium com detalhes em monograma. Acabamento caprichado e caimento regular.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 15790,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/camiseta-premium-monograma-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": true,
+   "sort": 23,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "P",
+     "stock": 10,
+     "sort": 10
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "M",
+     "stock": 10,
+     "sort": 11
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "G",
+     "stock": 10,
+     "sort": 12
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "GG",
+     "stock": 10,
+     "sort": 13
+    }
+   ]
+  },
+  {
+   "slug": "look-camiseta-vermelha-jeans-black",
+   "name": "Look Camiseta Vermelha + Calça Jeans Black",
+   "category": "combos",
+   "description": "Camiseta vermelha com bordado dourado, calça jeans black com puídos e tênis branco com faixa tricolor.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta vermelha bordado dourado",
+    "Calça jeans black destroyed",
+    "Tênis branco faixa tricolor"
+   ],
+   "price_cents": 36190,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-camiseta-vermelha-jeans-black-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": false,
+   "sort": 24,
+   "variants": [
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "40",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "42",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "44",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Vermelho",
+     "color_hex": "#B3232B",
+     "size": "46",
+     "stock": 10,
+     "sort": 4
+    }
+   ]
+  },
+  {
+   "slug": "conjunto-camisa-bermuda-preto",
+   "name": "Conjunto Camisa + Bermuda Preto",
+   "category": "conjuntos",
+   "description": "Conjunto de camisa de botão e bermuda em tecido texturizado preto. Elegância all black para qualquer hora.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 23690,
+   "compare_at_cents": 28890,
+   "badge": "18% OFF",
+   "images": [
+    "/images/products/conjunto-camisa-bermuda-preto-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 25,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "camiseta-streetwear-estampada",
+   "name": "Camiseta Streetwear Estampada",
+   "category": "camisetas",
+   "description": "Camiseta preta oversized com estampas streetwear coloridas. Cada peça com arte de impacto.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 14990,
+   "compare_at_cents": null,
+   "badge": "NOVO",
+   "images": [
+    "/images/products/camiseta-streetwear-estampada-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 26,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "look-basquete-preto",
+   "name": "Look Basquete Preto",
+   "category": "combos",
+   "description": "Camiseta preta com estampa esportiva, bermuda estilo basquete com faixas brancas e slide preto. O look esportivo do drop.",
+   "composition": "",
+   "combo_items": [
+    "Camiseta preta estampa esportiva",
+    "Bermuda basquete preta",
+    "Chinelo slide preto"
+   ],
+   "price_cents": 47790,
+   "compare_at_cents": null,
+   "badge": "COMBO",
+   "images": [
+    "/images/products/look-basquete-preto-hd.jpg"
+   ],
+   "is_combo": true,
+   "featured": false,
+   "sort": 27,
+   "variants": [
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "P",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "M",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "G",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Preto",
+     "color_hex": "#0B0B0B",
+     "size": "GG",
+     "stock": 10,
+     "sort": 3
+    }
+   ]
+  },
+  {
+   "slug": "tenis-branco-classico",
+   "name": "Tênis Branco Clássico",
+   "category": "tenis",
+   "description": "Tênis branco de cano baixo em couro, com solado de borracha. O coringa que todo guarda-roupa precisa.",
+   "composition": "",
+   "combo_items": [],
+   "price_cents": 31390,
+   "compare_at_cents": null,
+   "badge": null,
+   "images": [
+    "/images/products/tenis-branco-classico-hd.jpg"
+   ],
+   "is_combo": false,
+   "featured": false,
+   "sort": 28,
+   "variants": [
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "38",
+     "stock": 10,
+     "sort": 0
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "39",
+     "stock": 10,
+     "sort": 1
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "40",
+     "stock": 10,
+     "sort": 2
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "41",
+     "stock": 10,
+     "sort": 3
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "42",
+     "stock": 10,
+     "sort": 4
+    },
+    {
+     "color": "Branco",
+     "color_hex": "#F4F4F2",
+     "size": "43",
+     "stock": 10,
+     "sort": 5
+    }
+   ]
+  }
+ ]
+}

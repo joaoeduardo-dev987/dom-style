@@ -1,0 +1,187 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-matte-black: #0b0b0b;
+  --color-cream: #f5f2ec;
+  --color-gold: #c9a227;
+  --color-gold-dark: #755b00;
+  --color-gold-light: #ecc246;
+  --color-success: #1b6b3a;
+  --color-error: #ba1a1a;
+  --color-error-light: #ffb4ab;
+
+  --color-surface: #f5f2ec;
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #efece5;
+  --color-surface-container: #eae6dd;
+  --color-surface-high: #e2ddd3;
+  --color-surface-highest: #d8d3c8;
+  --color-on-surface: #0b0b0b;
+  --color-on-surface-variant: #444748;
+  --color-outline: #6c6f6f;
+  --color-outline-variant: #c4c7c7;
+  --color-primary-container: #1c1b1b;
+
+  --color-dark-container: #1c1c19;
+  --color-dark-on-surface-variant: #c4c7c7;
+  --color-dark-outline-variant: #444748;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+
+  --text-display-lg: 64px;
+  --text-display-lg--line-height: 68px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 800;
+  --text-display-mobile: 32px;
+  --text-display-mobile--line-height: 36px;
+  --text-display-mobile--letter-spacing: -0.25px;
+  --text-display-mobile--font-weight: 800;
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: 0.5px;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-mobile: 28px;
+  --text-headline-mobile--line-height: 32px;
+  --text-headline-mobile--letter-spacing: 0.25px;
+  --text-headline-mobile--font-weight: 700;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0.5px;
+  --text-headline-md--font-weight: 700;
+  --text-headline-sm: 18px;
+  --text-headline-sm--line-height: 22px;
+  --text-headline-sm--letter-spacing: 0.5px;
+  --text-headline-sm--font-weight: 700;
+  --text-script: 26px;
+  --text-script--line-height: 30px;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.5px;
+  --text-label-lg--font-weight: 600;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.5px;
+  --text-label-md--font-weight: 600;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.6px;
+  --text-label-sm--font-weight: 600;
+}
+
+@theme inline {
+  --font-headline: var(--font-barlow), 'Arial Narrow', sans-serif;
+  --font-script: var(--font-pinyon), cursive;
+  --font-body: var(--font-commissioner), system-ui, sans-serif;
+  --font-label: var(--font-commissioner), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .input {
+    @apply min-h-12 w-full border border-outline-variant bg-surface px-gutter-md font-body text-body-lg text-on-surface outline-none transition-colors placeholder:text-on-surface-variant/70 focus:border-matte-black disabled:opacity-60;
+  }
+  .input-error {
+    @apply border-error;
+  }
+  .label {
+    @apply mb-gutter-xs block font-label text-label-md uppercase;
+  }
+  .btn-primary {
+    @apply inline-flex min-h-[52px] items-center justify-center gap-gutter-sm bg-matte-black px-gutter-xl font-label text-label-lg tracking-wider text-cream uppercase transition-colors hover:bg-primary-container disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-outline {
+    @apply inline-flex min-h-[52px] items-center justify-center gap-gutter-sm border border-matte-black px-gutter-xl font-label text-label-lg tracking-wider text-on-surface uppercase transition-colors hover:bg-surface-high disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-gold-outline {
+    @apply inline-flex min-h-12 items-center justify-center border border-gold bg-transparent px-gutter-xl font-label text-label-lg tracking-widest text-gold uppercase transition-colors hover:bg-gold hover:text-matte-black;
+  }
+  .card {
+    @apply border border-outline-variant bg-surface-lowest;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ---------------------------------------------------------------
+     Painel /admin — claro, arredondado e legível (pensado para quem
+     não é da área técnica). Texto normal, sem caixa alta.
+     --------------------------------------------------------------- */
+  .adm {
+    @apply min-h-screen bg-[#F6F6F4] font-body text-[15px] text-neutral-900;
+  }
+  .adm-card {
+    @apply rounded-2xl border border-neutral-200/80 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)];
+  }
+  .adm-title {
+    @apply font-body text-2xl font-semibold tracking-tight text-neutral-900 md:text-[28px];
+  }
+  .adm-h2 {
+    @apply font-body text-lg font-semibold text-neutral-900;
+  }
+  .adm-muted {
+    @apply text-sm text-neutral-500;
+  }
+  .adm-label {
+    @apply mb-1.5 block text-sm font-medium text-neutral-800;
+  }
+  .adm-hint {
+    @apply mt-1.5 text-[13px] leading-snug text-neutral-500;
+  }
+  .adm-input {
+    @apply min-h-11 w-full rounded-xl border border-neutral-300 bg-white px-3.5 text-[15px] text-neutral-900 outline-none transition placeholder:text-neutral-400 focus:border-neutral-900 focus:ring-4 focus:ring-neutral-900/5 disabled:bg-neutral-50;
+  }
+  textarea.adm-input {
+    @apply min-h-0 py-2.5;
+  }
+  .adm-btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-neutral-900 px-5 text-[15px] font-medium text-white transition hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .adm-btn-light {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-neutral-300 bg-white px-5 text-[15px] font-medium text-neutral-900 transition hover:bg-neutral-50 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .adm-btn-danger {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-red-600 px-5 text-[15px] font-medium text-white transition hover:bg-red-700 disabled:opacity-50;
+  }
+  .adm-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium whitespace-nowrap;
+  }
+}
